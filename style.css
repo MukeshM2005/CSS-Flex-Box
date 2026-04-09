@@ -1,0 +1,40 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+.container{
+    height: 1000px;
+    width: 100vw;
+    background-color: blanchedalmond;
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: baseline;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    margin: 5px;
+    padding: 5px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+}
+.box:hover{
+    box-shadow: 5px 5px 5px black;
+}
+#box1{
+    background-color: aqua;
+}
+#box2{
+    background-color: blue;
+}
+#box3{
+    background-color: orange;
+}
+#box4{
+    background-color: brown;
+}
